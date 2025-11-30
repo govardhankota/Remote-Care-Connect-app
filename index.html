@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Remote Care Connect </title>
+  <meta
+    name="description"
+    content="Remote Care Connect is a virtual respiratory monitoring platform that connects patients, clinicians, and care teams through real-time respiratory data, alerts, and dashboards."
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo" aria-label="Remote Care Connect logo">
+        <span class="logo-mark">RC</span>
+        <span class="logo-text">
+          <span class="logo-title">Remote Care Connect</span>
+          <span class="logo-subtitle">Your Virtual Connect Platform</span>
+        </span>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+          ☰
+        </button>
+        <ul class="nav-links">
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#insights">Insights</a></li>
+          <li><a href="#audiences">Views</a></li>
+          <li><a href="#resources">Assets</a></li>
+          <li><a href="#partners">Architecture</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= IMAGE SLIDESHOW (AT VERY TOP) ================= -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <header class="section-header">
+        <h2>Project Gallery</h2>
+        <p>Hover each slide to explore SWOT and dashboard insights.</p>
+      </header>
+
+      <div class="slider">
+        <button class="slider-btn prev" aria-label="Previous slide">‹</button>
+
+        <div class="slider-window">
+          <div class="slider-track">
+
+            <!-- SLIDE 1 - SWOT -->
+            <article class="slide">
+              <div class="slide-image">
+                 <img src="SWOT.png" alt="Remote Care Connect SWOT Analysis" />
+                <div class="slide-overlay">
+                  <h3>Remote Care Connect SWOT Analysis</h3>
+                  <p>Review strengths, weaknesses, opportunities, and threats of the RCC ecosystem.</p>
+                  <a href="swot.html" class="btn btn-primary btn-sm">
+                    View SWOT →
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- SLIDE 2 – Distress & Doctor Performance -->
+            <article class="slide">
+              <div class="slide-image">
+                <img src="img1.png" alt="Respiratory distress detection dashboard" />
+                <div class="slide-overlay">
+                  <h3>Respiratory Distress & Doctor Performance</h3>
+                  <p>Visualizes severity trends, device performance, and clinical response metrics.</p>
+                  <!-- Replace # with your Power BI detection dashboard link -->
+                  <a href="https://app.powerbi.com/view?r=eyJrIjoiMzYwZTU1OWMtODJkOS00OGI0LWEwMTEtM2JjZmRmZGI3NmVhIiwidCI6ImNiMGNiZDgzLTU4ZGQtNDVhNS1hYWViLTc5Y2M0NDBmYjAzOCIsImMiOjF9" class="btn btn-primary btn-sm" target="_blank">
+                    Open detection dashboard →
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- SLIDE 3 – KPI Dashboard -->
+            <article class="slide">
+              <div class="slide-image">
+                <img src="img2.png" alt="KPI dashboard overview" />
+                <div class="slide-overlay">
+                  <h3>Program KPI Overview</h3>
+                  <p>Shows AvgResp, adherence, uptime, and readmissions across the virtual program.</p>
+                  <!-- Replace # with your Power BI KPI dashboard link -->
+                  <a href="https://app.powerbi.com/view?r=eyJrIjoiMzYwZTU1OWMtODJkOS00OGI0LWEwMTEtM2JjZmRmZGI3NmVhIiwidCI6ImNiMGNiZDgzLTU4ZGQtNDVhNS1hYWViLTc5Y2M0NDBmYjAzOCIsImMiOjF9" class="btn btn-primary btn-sm" target="_blank">
+                    Open KPI dashboard →
+                  </a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <button class="slider-btn next" aria-label="Next slide">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HERO SECTION ================= -->
+  <main id="main">
+    <section id="hero" class="hero-section">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Explore RCC</p>
+          <h1>Empowering Virtual Respiratory Care at Home</h1>
+          <p class="hero-subtitle">
+            Real-time monitoring, predictive alerts, and AI-driven insights for safer home-based respiratory care.
+          </p>
+
+          <div class="hero-actions">
+            <!-- Replace # with your main RCC Power BI URL -->
+            <a href="#" class="btn btn-primary">Open RCC Dashboard</a>
+            <a href="#insights" class="btn btn-outline">View Insights</a>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="hero-card">
+            <h2>Current Snapshot</h2>
+            <ul class="mini-kpi-list">
+              <li>
+                <span class="mini-kpi-label">High-severity alerts</span>
+                <span class="mini-kpi-value">7</span>
+              </li>
+              <li>
+                <span class="mini-kpi-label">Avg Resp Rate</span>
+                <span class="mini-kpi-value">18 bpm</span>
+              </li>
+              <li>
+                <span class="mini-kpi-label">SpO₂ &lt; 90%</span>
+                <span class="mini-kpi-value">12 events</span>
+              </li>
+              <li>
+                <span class="mini-kpi-label">Adherence &gt; 90%</span>
+                <span class="mini-kpi-value">84%</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INSIGHTS ================= -->
+    <section id="insights" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Remote Care Insights</h2>
+          <p>Actionable metrics that help clinicians respond faster and improve patient outcomes.</p>
+        </header>
+
+        <div class="insights-layout">
+          <div class="insights-copy">
+            <h3>Understanding Risk Signals</h3>
+            <p>
+              RCC aggregates vitals, device logs, and alert patterns to detect early deterioration and
+              prioritize patients most at risk of respiratory instability.
+            </p>
+            <ul class="kpi-list">
+              <li>High-risk respiratory patterns across conditions and devices</li>
+              <li>Condition-based alert clusters and escalation trends</li>
+              <li>Insights into device reliability and missed readings</li>
+              <li>Predictive signals that inform earlier clinical interventions</li>
+            </ul>
+          </div>
+
+          <div class="insights-kpis">
+            <div class="big-kpi">
+              <p class="big-kpi-label">Monitoring Days</p>
+              <p class="big-kpi-value">4,800</p>
+            </div>
+
+            <div class="big-kpi">
+              <p class="big-kpi-label">Total Alerts</p>
+              <p class="big-kpi-value">1,264</p>
+            </div>
+
+            <div class="big-kpi">
+              <p class="big-kpi-label">Escalations</p>
+              <p class="big-kpi-value">9%</p>
+            </div>
+
+            <div class="big-kpi">
+              <p class="big-kpi-label">High Adherence</p>
+              <p class="big-kpi-value">76%</p>
+            </div>
+
+            <div class="big-kpi">
+              <p class="big-kpi-label">AI-Assisted Triage</p>
+              <p class="big-kpi-value">32%</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ROLE-BASED VIEWS ================= -->
+    <section id="audiences" class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <h2>Role-Based Views in Remote Care Connect</h2>
+          <p>
+            RCC provides tailored views for each role—from clinicians at the frontline to leaders
+            tracking long-term program impact.
+          </p>
+        </header>
+
+        <div class="audience-grid">
+          <article class="audience-card">
+            <h3>Clinician Console</h3>
+            <p>
+              Prioritized patient list with severity badges, trend charts, and alert timelines so
+              clinicians quickly see who is deteriorating, what changed, and which action is next.
+            </p>
+          </article>
+
+          <article class="audience-card">
+            <h3>Virtual Ward Overview</h3>
+            <p>
+              Aggregated view of active patients by condition, risk band, and device status to help
+              charge nurses and respiratory therapists balance workload and escalation risk.
+            </p>
+          </article>
+
+          <article class="audience-card">
+            <h3>Patient Companion View</h3>
+            <p>
+              Simple explanations of readings, adherence prompts, and education tiles so patients
+              understand why alerts fire and how to manage their breathing at home.
+            </p>
+          </article>
+
+          <article class="audience-card">
+            <h3>Program Manager Cockpit</h3>
+            <p>
+              KPIs for enrollment, readmissions, ED visits, and adherence across cohorts, supporting
+              decisions about eligibility criteria, panel size, and staffing models.
+            </p>
+          </article>
+
+          <article class="audience-card">
+            <h3>Quality &amp; Safety Lens</h3>
+            <p>
+              Drill-downs into high-severity alerts, near misses, and delay-to-escalation patterns,
+              designed for root-cause reviews and protocol refinement.
+            </p>
+          </article>
+
+          <article class="audience-card">
+            <h3>Data &amp; Cloud Operations</h3>
+            <p>
+              Health of data pipelines, device connectivity, and refresh frequency to ensure RCC
+              dashboards remain reliable, performant, and secure at scale.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ARCHITECTURE & SECURITY ================= -->
+    <section id="partners" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Architecture &amp; Security at a Glance</h2>
+          <p>
+            Remote Care Connect is a cloud-native analytics layer that sits between home devices,
+            clinical systems, and decision makers.
+          </p>
+        </header>
+
+        <div class="partners-grid">
+          <article class="partner-card">
+            <h3>Data Ingestion Layer</h3>
+            <p>
+              Streams respiratory vitals, SpO₂ readings, and alert events from monitored devices
+              into a secure landing zone with validation, de-duplication, and timestamping.
+            </p>
+          </article>
+
+          <article class="partner-card">
+            <h3>Analytics &amp; KPI Engine</h3>
+            <p>
+              Aggregates patient-level data into cohort metrics—adherence, alert rates, escalation
+              patterns, and readmissions—served into Power BI dashboards in near real time.
+            </p>
+          </article>
+
+          <article class="partner-card">
+            <h3>Access &amp; Identity</h3>
+            <p>
+              Role-based access control for clinicians, administrators, and analysts following
+              least-privilege principles with audit logs for dashboard access and filters.
+            </p>
+          </article>
+
+          <article class="partner-card">
+            <h3>Security &amp; Compliance</h3>
+            <p>
+              Encryption in transit and at rest, network segmentation, and log monitoring designed
+              to align with HIPAA expectations for remote monitoring and telehealth analytics.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECT ASSETS & DOCUMENTATION ================= -->
+    <section id="resources" class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <h2>Project Assets &amp; Documentation</h2>
+          <p>
+            These artifacts capture how Remote Care Connect was planned, designed, and evaluated as
+            a graduate-level health informatics and analytics project.
+          </p>
+        </header>
+
+        <div class="resource-grid">
+          <article class="resource-card">
+            <h3>Project Design Brief</h3>
+            <p>
+              Problem statement, goals, clinical context, and scope of the virtual respiratory
+              monitoring program.
+            </p>
+            <!-- Put your design brief PDF link here -->
+            <a href="Remote care connect final up.docx" class="card-link">View brief →</a>
+          </article>
+
+          <article class="resource-card">
+            <h3>Dashboard Walkthrough Slides</h3>
+            <p>
+              Screenshots and explanations of RCC dashboards, including KPI overview, virtual ward
+              map, and clinician workflow views.
+            </p>
+            <a href="img1.png" class="card-link">Open slides →</a>
+            <a href="img2.png" class="card-link">Open slides →</a>
+          </article>
+
+          <article class="resource-card">
+            <h3>Architecture &amp; Sequence Diagrams</h3>
+            <p>
+              High-level architecture diagram and interaction flows showing how data moves from
+              devices to dashboards.
+            </p>
+            <a href="Remote Care Connect - Web Application Architecture.png" class="card-link">View diagrams →</a>
+          </article>
+
+          <article class="resource-card">
+            <h3>Dataset &amp; Data Dictionary</h3>
+            <p>
+              Synthetic dataset fields, KPI definitions, and rules used to simulate alerts,
+              adherence, and outcomes in RCC.
+            </p>
+            <a href="RemoteCareConnect_merged.csv" class="card-link">Download dataset →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a  href="https://govardhankota.github.io/Remote-Care-Connect/"class="footer-brand">Remote Care Connect</a>
+            <p class="footer-meta small">Academic prototype – Virtual respiratory analytics</p>
+    </div>
+  </footer>
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script>
+    /* NAV TOGGLE */
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    if (navToggle && navLinks) {
+      navToggle.addEventListener('click', () => {
+        const expanded = navToggle.getAttribute('aria-expanded') === "true";
+        navToggle.setAttribute('aria-expanded', !expanded);
+        navLinks.classList.toggle('nav-open');
+      });
+    }
+
+    /* SLIDER LOGIC */
+    const sliderTrack = document.querySelector(".slider-track");
+    const slides = document.querySelectorAll(".slide");
+    const prevBtn = document.querySelector(".slider-btn.prev");
+    const nextBtn = document.querySelector(".slider-btn.next");
+
+    if (sliderTrack && slides.length && prevBtn && nextBtn) {
+      let currentSlide = 0;
+
+      function moveSlide() {
+        sliderTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+      }
+
+      prevBtn.addEventListener("click", () => {
+        currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+        moveSlide();
+      });
+
+      nextBtn.addEventListener("click", () => {
+        currentSlide = (currentSlide + 1) % slides.length;
+        moveSlide();
+      });
+    }
+  </script>
+
+</body>
+</html>

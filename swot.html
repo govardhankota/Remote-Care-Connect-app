@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SWOT Analysis | Remote Care Connect</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    .swot-page {
+      max-width: 1100px;
+      margin: 3rem auto;
+      padding: 2rem;
+      background: #0b1121;
+      border-radius: 16px;
+      border: 1px solid rgba(148,163,184,0.25);
+      box-shadow: 0 6px 22px rgba(0,0,0,0.5);
+    }
+
+    .swot-page h1 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      text-align: center;
+      color: var(--accent);
+    }
+
+    .swot-image {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 2rem;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .swot-columns {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.2rem;
+    }
+
+    .swot-card {
+      background: #1e293b;
+      border-radius: 12px;
+      padding: 1rem;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .swot-card h2 {
+      margin-bottom: 0.6rem;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+
+    .swot-card ul {
+      margin-left: 1.2rem;
+      color: var(--text-soft);
+      font-size: 0.95rem;
+      line-height: 1.4rem;
+    }
+
+    .back-link {
+      display: block;
+      margin-top: 2.5rem;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    @media(max-width: 800px) {
+      .swot-columns {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media(max-width: 520px) {
+      .swot-columns {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="swot-page">
+    <h1>Remote Care Connect – Full SWOT Analysis</h1>
+
+    <!-- Replace with your real SWOT image -->
+    <img src="images/rcc-swot.png" alt="SWOT Analysis" class="swot-image" />
+
+    <div class="swot-columns">
+
+      <!-- STRENGTHS -->
+      <div class="swot-card">
+        <h2>Strengths</h2>
+        <ul>
+          <li>HIPAA-compliant design ensures patient data privacy and regulatory trust.</li>
+          <li>Real-time monitoring improves clinical decision-making and reduces readmissions.</li>
+          <li>Responsive dashboards increase doctor/patient engagement.</li>
+          <li>IoT device integration automates data collection and improves accuracy.</li>
+          <li>Strong interdisciplinary project team with clear RACI structure.</li>
+        </ul>
+      </div>
+
+      <!-- WEAKNESSES -->
+      <div class="swot-card">
+        <h2>Weaknesses</h2>
+        <ul>
+          <li>Complex setup due to integration with diverse sensors and APIs.</li>
+          <li>High initial cost for cloud infrastructure and encryption.</li>
+          <li>Requires stable internet for real-time analysis.</li>
+          <li>Limited interoperability with legacy EHR systems.</li>
+          <li>Requires ongoing user training and technical support.</li>
+        </ul>
+      </div>
+
+      <!-- OPPORTUNITIES -->
+      <div class="swot-card">
+        <h2>Opportunities</h2>
+        <ul>
+          <li>Growing adoption of telehealth and remote monitoring post-pandemic.</li>
+          <li>Potential partnerships with hospitals, insurers and RPM vendors.</li>
+          <li>AI analytics for early deterioration detection.</li>
+          <li>Expansion into chronic-care and wellness management.</li>
+          <li>Eligibility for health innovation grants and research funding.</li>
+        </ul>
+      </div>
+
+      <!-- THREATS -->
+      <div class="swot-card">
+        <h2>Threats</h2>
+        <ul>
+          <li>Cybersecurity threats such as breaches and ransomware.</li>
+          <li>Regulatory changes (HIPAA, GDPR) increasing compliance load.</li>
+          <li>Competition from established RPM platforms.</li>
+          <li>User resistance from non-tech-savvy patients.</li>
+          <li>Delays due to vendor dependencies or budget fluctuations.</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <a class="back-link" href="index.html">← Back to Remote Care Connect</a>
+
+  </div>
+
+</body>
+</html>
